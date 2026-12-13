@@ -1,0 +1,42 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "StudentDatabaseApp/1.0.0": {
+        "dependencies": {
+          "System.Data.SQLite": "2.0.5"
+        },
+        "runtime": {
+          "StudentDatabaseApp.dll": {}
+        }
+      },
+      "System.Data.SQLite/2.0.5": {
+        "runtime": {
+          "lib/netstandard2.1/System.Data.SQLite.dll": {
+            "assemblyVersion": "2.0.5.0",
+            "fileVersion": "2.0.5.0",
+            "localPath": "System.Data.SQLite.dll"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "StudentDatabaseApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.Data.SQLite/2.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9KWfnTnMN5Mu+jrmA7a32ORM16ZbsN922mss/SMQu1v4hFxhP9W4lixKJFS4YMJszx7hwvJX1IZTQx0b2FlZMg==",
+      "path": "system.data.sqlite/2.0.5",
+      "hashPath": "system.data.sqlite.2.0.5.nupkg.sha512"
+    }
+  }
+}

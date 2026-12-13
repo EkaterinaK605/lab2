@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "E6TBiHGcIlg=",
+  "success": true,
+  "projectFilePath": "F:\\Projects\\Kimi\\Projects\\General\\course469 (ПОГИ)\\Результаты_ПОГИ\\02_Лабораторная_2\\src\\StudentDatabaseApp\\StudentDatabaseApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\stub.system.data.sqlite.core.netstandard\\1.0.119\\stub.system.data.sqlite.core.netstandard.1.0.119.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\system.data.sqlite.core\\1.0.119\\system.data.sqlite.core.1.0.119.nupkg.sha512"
+  ],
+  "logs": []
+}
